@@ -1,0 +1,240 @@
+<!--
+  Section: B.Tech CSE (AI/ML) - Section F (1st Year, Semester 1)
+  Project Name: Web Dev I Lab Assignment 3 - Responsive Personal Portfolio Website (CSS Advanced)
+  Page Name: index.html
+  Student Name: Mayank Bodwal
+  Roll Number: 2601730239
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayank Bodwal | Responsive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header (Flexbox) -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="#top" class="brand-logo">My Portfolio</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (Flexbox) -->
+    <section class="hero-section">
+      <div class="container hero-flex">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I am Mayank Bodwal</p>
+          <h1 class="animated-role">AI/ML &amp; Web Developer</h1>
+          <p class="hero-subtitle">
+            Building responsive web interfaces, Python utilities, and Linux shell workflows as a
+            B.Tech CSE (AI/ML) student.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a
+              href="https://github.com/mayank0703"
+              class="btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub Profile</a>
+          </div>
+        </div>
+
+        <div class="hero-image-box">
+          <img
+            src="images/profile.png"
+            alt="Avatar portrait of Mayank Bodwal"
+            class="hero-avatar"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section fade-in">
+      <div class="container">
+        <h2 class="section-heading">About Me</h2>
+        <p class="about-paragraph">
+          Hello! My name is <strong>Mayank Bodwal</strong> (Roll No. 2601730239), and I am a
+          first-year Semester 1 student pursuing a B.Tech in Computer Science and Engineering
+          (AI/ML) at K.R. Mangalam University. I love creating responsive websites with modern HTML
+          and CSS, writing clean Python scripts, and working in the Linux command line. With a
+          consistent, hands-on mindset, I am focused on sharpening my engineering fundamentals and
+          building meaningful projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section (CSS Grid) -->
+    <section id="skills" class="section fade-in">
+      <div class="container">
+        <h2 class="section-heading">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>Intermediate</p>
+          </div>
+          <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Intermediate</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Learning</p>
+          </div>
+          <div class="skill-card">
+            <h3>Python</h3>
+            <p>Intermediate</p>
+          </div>
+          <div class="skill-card">
+            <h3>Linux Shell</h3>
+            <p>Intermediate</p>
+          </div>
+          <div class="skill-card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Intermediate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (CSS Grid) -->
+    <section id="projects" class="section fade-in">
+      <div class="container">
+        <h2 class="section-heading">My Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Developer Portfolio</h3>
+            <p>
+              My live personal developer portfolio highlighting skills, academic progress, and
+              coding profiles with a clean modern design.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive</span>
+            </div>
+            <a
+              href="https://mayank0703.github.io/DeveloperPortfolio"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Live Demo &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Web Dev Capstone (Lab 5)</h3>
+            <p>
+              A multi-section web development capstone built with semantic markup, structured CSS
+              layouts, and interactive navigation components.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Capstone</span>
+            </div>
+            <a
+              href="https://github.com/mayank0703/Web-dev-capstone-Mayank-lab5"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub Repo &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Linux Shell &amp; Python Scripts</h3>
+            <p>
+              Automation scripts written in Bash and Python programs built during first-semester
+              CSE coursework for problem solving and workflow tasks.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Linux</span>
+              <span>Bash</span>
+            </div>
+            <a
+              href="https://github.com/mayank0703"
+              class="card-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View on GitHub &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in">
+      <div class="container">
+        <h2 class="section-heading">Contact Me</h2>
+        <form
+          class="contact-card"
+          action="mailto:mayankbodwal03@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            >
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            >
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Write your message"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Mayank Bodwal. All rights reserved.</p>
+      <div class="social-links">
+        <a href="mailto:mayankbodwal03@gmail.com">Email</a>
+        <a href="https://github.com/mayank0703" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/mayank-bodwal-b0767a400" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://mayank0703.github.io/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to Top">&uarr; Back to Top</a>
+</body>
+</html>
